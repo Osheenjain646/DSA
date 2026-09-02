@@ -3,7 +3,7 @@ package Lecture49;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Scanner;
-
+// Recursion , Bitmasking , Complete Search , Tree Traversal ( Depth-First Search )
 public class travelling_salesman_problem {
 
     public static int minCostBrute(int[][]distance , int n , int start , int currentCity , int visited){
